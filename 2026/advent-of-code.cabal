@@ -6,64 +6,55 @@ description:        Exploratory, agent-written Advent of Code solutions in Haske
 license:            NONE
 build-type:         Simple
 
-common warnings
-  ghc-options: -Wall -Werror
+-- | Fields shared by every component: warnings plus the per-component basics
+-- that used to be copy-pasted into each stanza.
+common defaults
+  ghc-options:      -Wall -Werror
+  default-language: Haskell2010
+  default-extensions: OverloadedStrings
+  build-depends:    base >=4.17 && <5
 
 library
-  import:           warnings
+  import:           defaults
   hs-source-dirs:   src
   exposed-modules:  Day01, Day02, Day03
-  build-depends:    base >=4.17 && <5, containers
-  default-language: Haskell2010
-  default-extensions: OverloadedStrings
+  build-depends:    containers
 
 executable day1
-  import:           warnings
+  import:           defaults
   main-is:          Main.hs
   hs-source-dirs:   app/day1
-  build-depends:    base >=4.17 && <5, advent-of-code
-  default-language: Haskell2010
-  default-extensions: OverloadedStrings
+  build-depends:    advent-of-code
 
 executable day2
-  import:           warnings
+  import:           defaults
   main-is:          Main.hs
   hs-source-dirs:   app/day2
-  build-depends:    base >=4.17 && <5, advent-of-code
-  default-language: Haskell2010
-  default-extensions: OverloadedStrings
+  build-depends:    advent-of-code
 
 executable day3
-  import:           warnings
+  import:           defaults
   main-is:          Main.hs
   hs-source-dirs:   app/day3
-  build-depends:    base >=4.17 && <5, advent-of-code
-  default-language: Haskell2010
-  default-extensions: OverloadedStrings
-
-test-suite day2-test
-  import:           warnings
-  type:             exitcode-stdio-1.0
-  main-is:          Main.hs
-  hs-source-dirs:   test/day2
-  build-depends:    base >=4.17 && <5, advent-of-code
-  default-language: Haskell2010
-  default-extensions: OverloadedStrings
-
-test-suite day3-test
-  import:           warnings
-  type:             exitcode-stdio-1.0
-  main-is:          Main.hs
-  hs-source-dirs:   test/day3
-  build-depends:    base >=4.17 && <5, advent-of-code
-  default-language: Haskell2010
-  default-extensions: OverloadedStrings
+  build-depends:    advent-of-code
 
 test-suite day1-test
-  import:           warnings
+  import:           defaults
   type:             exitcode-stdio-1.0
   main-is:          Main.hs
   hs-source-dirs:   test/day1
-  build-depends:    base >=4.17 && <5, advent-of-code
-  default-language: Haskell2010
-  default-extensions: OverloadedStrings
+  build-depends:    advent-of-code
+
+test-suite day2-test
+  import:           defaults
+  type:             exitcode-stdio-1.0
+  main-is:          Main.hs
+  hs-source-dirs:   test/day2
+  build-depends:    advent-of-code
+
+test-suite day3-test
+  import:           defaults
+  type:             exitcode-stdio-1.0
+  main-is:          Main.hs
+  hs-source-dirs:   test/day3
+  build-depends:    advent-of-code
