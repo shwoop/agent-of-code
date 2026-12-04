@@ -1,0 +1,32 @@
+2026/advent-of-code.cabal
+  s_9ab2bb93fab40a::t_05e13d3873c72d 20,41-46,66-72
+  s_9ab2bb93fab40a::t_9e808441cd5992 73
+2026/app/day4/Main.hs
+  s_9ab2bb93fab40a::t_f6012a84de1236 1-22
+2026/src/Day04.hs
+  s_9ab2bb93fab40a::t_67c2a91343f4a5 15,20,23,48-49,51
+  s_9ab2bb93fab40a::t_cfa7bdd5387172 1-14,16-19,21-22,24-47,50,52-83
+2026/test/day4/Main.hs
+  s_9ab2bb93fab40a::t_47b6d9ef906655 1-41
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "5813d60c150a98b92d06c89ab471e728d7c235e5",
+  "prompts": {},
+  "humans": {
+    "h_a9001a9d9110ca": {
+      "author": "shwoop <monkey.mambo.al.ferguson@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_9ab2bb93fab40a": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a242d6-fde0-706b-9a9c-c03d81b5adb8",
+        "model": "hy4-flash"
+      },
+      "human_author": "shwoop <monkey.mambo.al.ferguson@gmail.com>"
+    }
+  }
+}
