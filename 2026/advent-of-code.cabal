@@ -17,7 +17,7 @@ common defaults
 library
   import:           defaults
   hs-source-dirs:   src
-  exposed-modules:  Day01, Day02, Day03
+  exposed-modules:  Day01, Day02, Day03, Day04
   build-depends:    containers
 
 executable day1
@@ -36,6 +36,12 @@ executable day3
   import:           defaults
   main-is:          Main.hs
   hs-source-dirs:   app/day3
+  build-depends:    advent-of-code
+
+executable day4
+  import:           defaults
+  main-is:          Main.hs
+  hs-source-dirs:   app/day4
   build-depends:    advent-of-code
 
 test-suite day1-test
@@ -57,4 +63,11 @@ test-suite day3-test
   type:             exitcode-stdio-1.0
   main-is:          Main.hs
   hs-source-dirs:   test/day3
+  build-depends:    advent-of-code
+
+test-suite day4-test
+  import:           defaults
+  type:             exitcode-stdio-1.0
+  main-is:          Main.hs
+  hs-source-dirs:   test/day4
   build-depends:    advent-of-code
