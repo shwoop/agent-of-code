@@ -1,0 +1,26 @@
+2026/test/day4/Main.hs
+  s_9ab2bb93fab40a::t_debc95350c108a 3-5,24-42,55-56,58
+2026/src/Day04.hs
+  s_9ab2bb93fab40a::t_f968306c8b2d3a 7-8,47-48,50
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "295a41a04bb1426dc5745f61fa77d41275ec6b5d",
+  "prompts": {},
+  "humans": {
+    "h_a9001a9d9110ca": {
+      "author": "shwoop <monkey.mambo.al.ferguson@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_9ab2bb93fab40a": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a242d6-fde0-706b-9a9c-c03d81b5adb8",
+        "model": "hy4-flash"
+      },
+      "human_author": "shwoop <monkey.mambo.al.ferguson@gmail.com>"
+    }
+  }
+}
