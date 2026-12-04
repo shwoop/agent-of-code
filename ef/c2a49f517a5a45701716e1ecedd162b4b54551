@@ -1,0 +1,19 @@
+2026/advent-of-code.cabal
+  s_8caabc80d9f6a3::t_b8b0614b6409a3 9-15,18,21,24,27,30,33,36,39-46,49,53,56,60
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "efc2a49f517a5a45701716e1ecedd162b4b54551",
+  "prompts": {},
+  "sessions": {
+    "s_8caabc80d9f6a3": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a242a6-02ab-7261-9929-c468fee648be",
+        "model": "deepseek-v4-flash-0731"
+      },
+      "human_author": "shwoop <monkey.mambo.al.ferguson@gmail.com>"
+    }
+  }
+}
